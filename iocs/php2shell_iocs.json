@@ -1278,6 +1278,15 @@
     "context": "Active PHP2Shell exploitation & scanning infrastructure; PHP2Shell: Critical RCE Vulnerabilities Prompt Emergency Patches; Critical PHP Vulnerabilities Enable Remote Code Execution Attacks"
   },
   {
+    "indicator": "185.65.134.250",
+    "type": "ip",
+    "first_seen": "2026-10-21",
+    "source": "https://fortiguard.fortinet.com/outbreak-alert/php2shell",
+    "reported_by": "FortiGuard",
+    "confidence": "high",
+    "context": "Active PHP2Shell exploitation & scanning infrastructure"
+  },
+  {
     "indicator": "186.22.19.172",
     "type": "ip",
     "first_seen": "2026-10-24",
