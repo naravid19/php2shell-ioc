@@ -1125,6 +1125,15 @@
     "context": "Observed scanning & exploitation infrastructure across 216 hosts; CYFIRMA Threat Advisory: Suspected DPRK Campaign staging PHP2Shell Targeting against Global PHP infrastructure - CYFIRMA - CC=DE ASN=AS51167 contabo gmbh; Suspected DPRK campaign staging & scan infrastructure targeting PHP2Shell"
   },
   {
+    "indicator": "175.100.42.26",
+    "type": "ip",
+    "first_seen": "2026-10-21",
+    "source": "https://fortiguard.fortinet.com/outbreak-alert/php2shell",
+    "reported_by": "FortiGuard",
+    "confidence": "high",
+    "context": "Active PHP2Shell exploitation & scanning infrastructure"
+  },
+  {
     "indicator": "176.236.127.109",
     "type": "ip",
     "first_seen": "2026-10-21",
