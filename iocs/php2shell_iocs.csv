@@ -204,6 +204,7 @@ z-cg.com,domain,2026-10-22,https://otx.alienvault.com/pulse/6adb5b8a2a3830a43348
 45.156.129.57,ip,2026-10-21,https://otx.alienvault.com/browse/global/pulses?q=tag:%22php2shell%22,AlienVault OTX,high,AlienVault OTX community & threat pulse telemetry
 45.156.131.22,ip,2026-10-21,https://otx.alienvault.com/browse/global/pulses?q=tag:%22php2shell%22,AlienVault OTX,high,AlienVault OTX community & threat pulse telemetry
 45.198.224.10,ip,2026-10-21,https://fortiguard.fortinet.com/outbreak-alert/php2shell,FortiGuard,high,Active PHP2Shell exploitation & scanning infrastructure
+45.198.224.104,ip,2026-10-21,https://fortiguard.fortinet.com/outbreak-alert/php2shell,FortiGuard,high,Active PHP2Shell exploitation & scanning infrastructure
 45.198.224.110,ip,2026-10-21,https://fortiguard.fortinet.com/outbreak-alert/php2shell,FortiGuard,high,Active PHP2Shell exploitation & scanning infrastructure
 45.198.224.114,ip,2026-10-21,https://fortiguard.fortinet.com/outbreak-alert/php2shell,FortiGuard,high,Active PHP2Shell exploitation & scanning infrastructure
 45.198.224.115,ip,2026-10-21,https://fortiguard.fortinet.com/outbreak-alert/php2shell,FortiGuard,high,Active PHP2Shell exploitation & scanning infrastructure
